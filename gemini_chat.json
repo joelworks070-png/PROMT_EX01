@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "saved_at": "2025-08-19T10:50:10.599441Z",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Error from backend 'gemini': 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro-latest:generateContent?key=AIzaSyAG6CDgLwepR8ENjUF1gSjMGqyOVp1LCk4"
+    },
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Error from backend 'gemini': 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro-latest:generateContent?key=AIzaSyAG6CDgLwepR8ENjUF1gSjMGqyOVp1LCk4"
+    }
+  ]
+}

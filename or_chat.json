@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "saved_at": "2025-08-19T11:09:54.526289Z",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hi"
+    },
+    {
+      "role": "assistant",
+      "content": "Error from backend 'openrouter': 404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions"
+    }
+  ]
+}
